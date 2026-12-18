@@ -6,4 +6,4 @@ Wiki je namenjen dokumentaciji projekta, tehničnim specifikacijam in skupinskim
 
 ## Dokumentacija
 
-- [Specifikacija API-ja](Specifikacija-API-ja)
+- [Specifikacija projekta](Specifikacija-projekta)
