@@ -27,7 +27,7 @@ Projekt je uspešen, če dosežemo teh pet ciljev:
 | Izid po roku vnese administrator in doda vir ali kratko pojasnilo. | Za resnične dogodke. |
 | Administrator ne napoveduje in ni na lestvici. | Pozna in vnaša izide. |
 | Pravilna napoved podvoji zastavljene točke, pri napačni jih študent izgubi. Na dogodek lahko zastavi največ 500 točk, vendar ne več, kot jih ima. Če izgubi vse, počaka na nov teden. | Pravilo je preprosto razložiti in preveriti. |
-| Sezona traja štiri tedne. Vsak študent začne vsak ponedeljek s 1000 točkami. Prva sezona je od 21. 12. do 17. 1. | Vsi začnejo enako, slab teden pa nikogar ne izloči za dolgo. |
+| Sezona traja štiri tedne. Vsak študent začne vsak ponedeljek s 1000 točkami. Prva sezona je od 21. 12. do 17. 1. Točke v aplikaciji imenujemo TUM. | Vsi začnejo enako, slab teden pa nikogar ne izloči za dolgo. |
 | Skupni rezultat je seštevek tedenskih dobičkov in izgub (končno stanje tedna minus 1000). Po njem razvrstimo študente. | Kdor ne igra, ne dobi prednosti zaradi tedenskih 1000 točk. |
 | Dogodek šteje v teden, v katerem je rok za napoved, tudi če je izid vnesen pozneje. Napovedujemo samo dogodke tekočega tedna. | Vedno je jasno, iz katerega tedna so zastavljene točke. |
 | Razveljavljen dogodek nikomur ne prinese točk, točke se povrnejo. | Dogodek lahko odpade ali nima jasnega izida. |
@@ -58,17 +58,24 @@ Uporabimo jih lahko tudi kot testne podatke.
 
 | Funkcija | Končana je, ko | Član |
 | --- | --- | --- |
-| Uporabniški račun | Se študent registrira, izbere fakulteto, se prijavi in odjavi. | 2 |
-| Dogodki | Administrator dogodek ustvari in uredi, študent vidi seznam in podrobnosti. | 3 in 2 |
-| Kategorije | Je dogodke mogoče prikazati po kategoriji. | 2 |
-| Napovedi | Študent zastavi točke in odda DA ali NE samo do roka, ponovna oddaja ni mogoča. | 3 |
-| Izidi | Administrator vnese ali popravi izid oziroma dogodek razveljavi. | 3 |
-| Točke in lestvici | Se po vnosu izida posodobita lestvici študentov in fakultet. | 4 |
-| Profil | Študent vidi svoje podatke, točke in zgodovino napovedi. | 2 in 4 |
+| Uporabniški račun | Se študent registrira, izbere fakulteto, se prijavi in odjavi. | Ema |
+| Dogodki | Administrator dogodek ustvari in uredi, študent vidi seznam in podrobnosti. | Vid in Ema |
+| Kategorije | Je dogodke mogoče prikazati po kategoriji. | Ema |
+| Napovedi | Študent zastavi točke in odda DA ali NE samo do roka, ponovna oddaja ni mogoča. | Vid |
+| Izidi | Administrator vnese ali popravi izid oziroma dogodek razveljavi. | Vid |
+| Točke in lestvici | Se po vnosu izida posodobita lestvici študentov in fakultet. | Tim |
+| Profil | Študent vidi svoje podatke, točke in zgodovino napovedi. | Ema in Tim |
 
-Pri profilu član 2 pripravi osebne podatke in spremembo gesla, član 4 pa točke, zgodovino in statistiko. Strani za vse funkcije izdela član 1, poti API in klice s strani član 6.
+Pri profilu Ema pripravi osebne podatke in spremembo gesla, Tim pa točke, zgodovino in statistiko. Strani za vse funkcije izdela Dragiša, poti API in klice s strani Rene.
 
 Neprijavljen obiskovalec vidi začetno stran, seznam dogodkov in podrobnosti. Za napoved, profil in lestvici se mora prijaviti.
+
+Emin predlog, pripombe do 19. 12.:
+
+- Geslo ima vsaj 15 znakov.
+- Vzdevek ima od 3 do 20 znakov.
+- V vzdevku so dovoljene črke, številke in podčrtaj.
+- Prijava velja 24 ur.
 
 Prvi priporočeni dodatek: naključni dogodki. Dodatkov ne začnemo pred 3. 1. in samo, če celoten krog igre deluje.
 
@@ -82,26 +89,27 @@ Po potrebi se še dogovorimo.
 
 | Področje | Izbira | Zakaj | Član |
 | --- | --- | --- | --- |
-| Backend | Python, Flask | Poznamo ga iz naloge 04. | 2–7 |
-| Videz | HTML, CSS, Bootstrap, Jinja | Gotovi gradniki za enoten videz. | 1 |
-| Interaktivnost | JavaScript, JSON | Stran podatke dobi prek API. | 6 |
-| Baza | PostgreSQL, SQLAlchemy, Alembic | Zanesljivi podatki in sledljive spremembe tabel. | 5 |
-| API | REST, Swagger (OpenAPI) | Opis API smo spoznali pri nalogi 02; Postman je neobvezen. | 6 |
-| Okolje | Docker Compose, GitHub Actions | Vsi imamo enako okolje, testi tečejo samodejno. | 7 |
+| Backend | Python, Flask | Poznamo ga iz naloge 04. | Vsi razen Dragiše |
+| Videz | HTML, CSS, Bootstrap, Jinja | Gotovi gradniki za enoten videz. | Dragiša |
+| Interaktivnost | JavaScript, JSON | Stran podatke dobi prek API. | Rene |
+| Baza | PostgreSQL, SQLAlchemy, Alembic | Zanesljivi podatki in sledljive spremembe tabel. | Radovan |
+| API | REST, Swagger (OpenAPI) | Opis API smo spoznali pri nalogi 02; Postman je neobvezen. | Rene |
+| Okolje | Docker Compose, GitHub Actions | Vsi imamo enako okolje, testi tečejo samodejno. | Domen |
 | Testi in koda | pytest, Git, Sphinx | Elementi s prejšnjih vaj in testi za Python. | Vsi |
 
 ## Kako so deli povezani
 
-Številka pomeni odgovornega člana.
+
+Ob vsakem delu je ime odgovornega člana.
 
 ```mermaid
 flowchart TD
-    A["Strani HTML · 1, klici API v JavaScriptu · 6"]
-    B["Flask REST API (JSON) · 6"]
-    C["Uporabniki · 2"]
-    D["Dogodki in napovedi · 3"]
-    E["Točke in lestvice · 4"]
-    F["SQLAlchemy in PostgreSQL · 5"]
+    A["Strani HTML · Dragiša, klici API v JavaScriptu · Rene"]
+    B["Flask REST API (JSON) · Rene"]
+    C["Uporabniki · Ema"]
+    D["Dogodki in napovedi · Vid"]
+    E["Točke in lestvice · Tim"]
+    F["SQLAlchemy in PostgreSQL · Radovan"]
     A --> B
     B --> C
     B --> D
@@ -111,11 +119,12 @@ flowchart TD
     E --> F
 ```
 
-Okolje: Docker in GitHub Actions – član 7.
+Okolje: Docker in GitHub Actions – Domen.
 
-To je ena aplikacija v dveh vsebnikih: Flask in PostgreSQL. Jinja pripravi ogrodje strani, JavaScript pa vse podatke pridobi prek API. API samo pokliče funkcije članov 2, 3 in 4, pravil igre ne ponavlja.
+To je ena aplikacija v dveh vsebnikih: Flask in PostgreSQL. Jinja pripravi ogrodje strani, JavaScript pa vse podatke pridobi prek API. API samo pokliče funkcije Eme, Vida in Tima, pravil igre ne ponavlja.
 
-**Primer, oddaja napovedi DA:** študent klikne gumb na strani (1), JavaScript pošlje zahtevo na API (6), preverita se prijava (2) ter rok, zastavek in napoved (3), podatki se shranijo (5). Ko je izid znan, se izračunajo točke (4). Ta tok mora prvi delovati v celoti.
+**Primer, oddaja napovedi DA:** študent klikne gumb na strani (Dragiša), JavaScript pošlje zahtevo na API (Rene), preverita se prijava (Ema) ter rok, zastavek in napoved (Vid), podatki se shranijo (Radovan). Ko je izid znan, se izračunajo točke (Tim). Ta tok mora prvi delovati v celoti.
+
 
 ## Tabele v bazi
 
@@ -142,7 +151,7 @@ erDiagram
 
 E-naslov in vzdevek sta enkratna, prav tako par uporabnik in dogodek v tabeli predictions.
 
-Stanja dogodka so odprt, zaključen in razveljavljen. Po roku strežnik napovedi ne sprejema več, tudi če je stanje še odprto. Zastavljene točke so v polju stake. Teden določimo iz roka dogodka, začetek sezone pa je v nastavitvah, zato posebna tabela ni potrebna. Tabele spreminja samo član 5.
+Stanja dogodka so odprt, zaključen in razveljavljen, v kodi pa `open`, `closed` in `cancelled`. Po roku strežnik napovedi ne sprejema več, tudi če je stanje še odprto. Zastavljene točke so v polju `stake`. Teden določimo iz roka dogodka, začetek sezone pa je v nastavitvah, zato posebna tabela ni potrebna. Tabele spreminja samo Radovan.
 
 **Začetni podatki:** fakultete, kategorije in prvi administrator se ustvarijo z enim ukazom. Administratorjevo geslo je v datoteki .env, ki je ne objavimo. Med testnimi podatki so samo izmišljeni uporabniki.
 
@@ -186,9 +195,11 @@ Primeri napake 409: oddaja po roku, ponovna oddaja napovedi ali premalo točk.
 
 - Podatki se izmenjujejo v formatu JSON.
 - Content-Type: application/json.
-- Datumi in časi so zapisani v formatu ISO 8601.
+- Vsi datumi in časi so zapisani v formatu ISO 8601, v časovnem pasu UTC, z oznako `Z` na koncu, na primer `2026-12-21T12:00:00Z`.
 - Identiteta prijavljenega uporabnika se pridobi iz seje.
 - Napake se vračajo v enotni obliki JSON.
+- Stanja dogodkov so `open`, `closed` in `cancelled`.
+- Zastavek mora biti pozitivno celo število in ne sme presegati 500 točk (TUM).
 
 Primer odgovora ob napaki:
 
@@ -248,16 +259,16 @@ Primer uspešnega odgovora (200):
 
 ```json
 [
-    {
-        "id": 1,
-        "question": "Ali bo uspešnost na zimskih izpitih presegla 70 %?",
-        "criterion": "Zimsko izpitno obdobje",
-        "category_id": 1,
-        "category_name": "Izpiti",
-        "deadline": "2027-02-19T23:59:00",
-        "status": "active",
-        "yes_percent": 64
-    }
+  {
+    "id": 1,
+    "question": "Ali bo jutri deževalo?",
+    "criterion": "Uradni podatki ARSO.",
+    "category_id": 1,
+    "category_name": "Vreme",
+    "deadline": "2027-02-19T12:00:00Z",
+    "status": "open",
+    "yes_percent": 60
+  }
 ]
 ```
 
@@ -275,12 +286,12 @@ Dostop: prijavljen študent.
 
 Primer zahteve:
 
-`PUT /api/events/12/prediction`
+`PUT /api/events/1/prediction`
 
 ```json
 {
-    "answer": "DA",
-    "stake": 200
+  "answer": "DA",
+  "stake": 200
 }
 ```
 
@@ -288,12 +299,12 @@ Primer uspešnega odgovora (200):
 
 ```json
 {
-    "id": 1,
-    "user_id": 1,
-    "event_id": 12,
-    "answer": "DA",
-    "stake": 200,
-    "created_at": "2026-12-21T12:00:00"
+  "id": 1,
+  "user_id": 1,
+  "event_id": 1,
+  "answer": "DA",
+  "stake": 200,
+  "created_at": "2026-12-18T12:30:00Z"
 }
 ```
 
@@ -301,7 +312,7 @@ ID uporabnika se pridobi iz seje in ga uporabnik ne pošilja v zahtevi.
 
 Možne napake:
 
-- 400 – neveljavni podatki.
+- `400` – neveljavni podatki, odgovor ni DA ali NE oziroma zastavek ni pozitivno celo število ali presega 500 točk.
 - 401 – uporabnik ni prijavljen.
 - 403 – uporabnik nima pravice do oddaje napovedi.
 - 404 – dogodek ne obstaja.
@@ -314,20 +325,22 @@ Možne napake:
 - Podrobnosti preostalih API poti se dopolnjujejo med razvojem.
 - API se dokumentira tudi v Swaggerju.
 
+Trenutni začasni odgovori API-ja so namenjeni razvoju in povezovanju uporabniškega vmesnika. Začasna prijava še ne preverja uporabnika v podatkovni bazi, napovedi pa se še ne shranjujejo. Dejanske funkcionalnosti bodo vključene v naslednjih fazah razvoja.
+
 ### Mape v repozitoriju
 
 Predlog: po potrebi se dopolni.
 
 | Mapa ali datoteka | Član |
 | --- | --- |
-| app/templates, app/static/css | 1 |
-| app/static/js | 6 |
-| app/services/auth.py, categories.py, event_list.py | 2 |
-| app/services/events.py, predictions.py | 3 |
-| app/services/scoring.py, statistics.py | 4 |
-| app/models, app/database, migrations | 5 |
-| app/api | 6 |
-| Dockerfile, compose.yaml, .env.example, .github/workflows | 7 |
-| docs (Sphinx) | 5 |
-| tests | Vsak za svoj del, usklajuje 7 |
-| README.md | 7, dopolnjujejo vsi |
+| app/templates, app/static/css | Dragiša |
+| app/static/js | Rene |
+| app/services/auth.py, categories.py, event_list.py | Ema |
+| app/services/events.py, predictions.py | Vid |
+| app/services/scoring.py, statistics.py | Tim |
+| app/models, app/database, migrations | Radovan |
+| app/api | Rene |
+| Dockerfile, compose.yaml, .env.example, .github/workflows | Domen |
+| docs (Sphinx) | Radovan |
+| tests | Vsak za svoj del, usklajuje Domen |
+| README.md | Domen, dopolnjujejo vsi |
