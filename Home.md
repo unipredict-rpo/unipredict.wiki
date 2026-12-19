@@ -7,3 +7,4 @@ Wiki je namenjen dokumentaciji projekta, tehničnim specifikacijam in skupinskim
 ## Dokumentacija
 
 - [Specifikacija projekta](Specifikacija-projekta)
+- [[Načrt dela in vloge]]
