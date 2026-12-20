@@ -8,3 +8,4 @@ Wiki je namenjen dokumentaciji projekta, tehničnim specifikacijam in skupinskim
 
 - [Specifikacija projekta](Specifikacija-projekta)
 - [[Načrt dela in vloge]]
+- [[Zapisniki in odločitve]]
