@@ -20,17 +20,21 @@ Projekt je uspešen, če dosežemo teh pet ciljev:
 
 | Pravilo | Zakaj tako |
 | --- | --- |
-| Dogodek je vprašanje z odgovorom DA ali NE. Ima kategorijo, jasen kriterij in rok za napovedi. | Izid je mogoče nedvoumno določiti. |
-| Teme so fakulteta in študentsko življenje, pozneje lahko tudi šport, vreme, kultura in teme za naključna vprašanja. | Igra je namenjena študentom. |
+| Dogodek je vprašanje z odgovorom DA ali NE. Ima kategorijo, jasen kriterij, rok za napoved in čas začetka. | Izid je mogoče nedvoumno določiti. |
+| Rok za napoved je najpozneje ob začetku dogodka, lahko je tudi enak. Po roku študent do vnosa izida vidi »čaka na izid«. | Nihče ne napoveduje, ko se dogodek že odvija. |
+| Po prvi napovedi se vprašanje in rok ne spreminjata več. | Vsi napovedujejo pod enakimi pogoji. |
+| Kategorij je pet: Fakulteta, Študentsko življenje, Šport, Vreme in Kultura. Seznam je stalen. | Igra je namenjena študentom. |
 | Vprašanja ustvari administrator. Izbira dogodke z negotovim izidom. | Predlogi študentov potrebujejo še pregled in potrjevanje. |
 | Študent ima pri dogodku eno napoved, ki je po oddaji (potrditvi) ne more več spremeniti. | Igra je poštena za vse. |
 | Izid po roku vnese administrator in doda vir ali kratko pojasnilo. | Za resnične dogodke. |
-| Administrator ne napoveduje in ni na lestvici. | Pozna in vnaša izide. |
-| Pravilna napoved podvoji zastavljene točke, pri napačni jih študent izgubi. Na dogodek lahko zastavi največ 500 točk, vendar ne več, kot jih ima. Če izgubi vse, počaka na nov teden. | Pravilo je preprosto razložiti in preveriti. |
+| Administrator ne napoveduje, ni na lestvici in nima fakultete. Ustvari se z začetnimi podatki. | Pozna in vnaša izide. |
+| Pravilna napoved podvoji zastavljene točke, pri napačni jih študent izgubi. Na dogodek lahko zastavi od 50 do 500 točk po korakih 50, vendar ne več, kot jih ima. Kdor ima manj kot 50 točk, počaka na nov teden. | Pravilo je preprosto razložiti in preveriti. |
 | Sezona traja štiri tedne. Vsak študent začne vsak ponedeljek s 1000 točkami. Prva sezona je od 21. 12. do 17. 1. Točke v aplikaciji imenujemo TUM. | Vsi začnejo enako, slab teden pa nikogar ne izloči za dolgo. |
 | Skupni rezultat je seštevek tedenskih dobičkov in izgub (končno stanje tedna minus 1000). Po njem razvrstimo študente. | Kdor ne igra, ne dobi prednosti zaradi tedenskih 1000 točk. |
 | Dogodek šteje v teden, v katerem je rok za napoved, tudi če je izid vnesen pozneje. Napovedujemo samo dogodke tekočega tedna. | Vedno je jasno, iz katerega tedna so zastavljene točke. |
 | Razveljavljen dogodek nikomur ne prinese točk, točke se povrnejo. | Dogodek lahko odpade ali nima jasnega izida. |
+| Prestavljen dogodek razveljavimo, točke vrnemo in po potrebi ustvarimo novega. Dogodka, ki že ima izid, ne razveljavimo, izid pa lahko popravimo. | Stare napovedi se ne prenašajo na drug termin. |
+| Če po popravku izida stanje pade pod 0, tako ostane. Študent do ponedeljka ne more oddati novih napovedi. | Že oddanih napovedi ne brišemo, nov teden pa začne znova s 1000. |
 | Izbrišemo lahko samo dogodek brez napovedi, drugega razveljavimo. | Napovedi študentov ne smejo izginiti iz zgodovine. |
 | Točke sproti izračunamo iz napovedi in izidov, posebne tabele točk ni. | Dvojno točkovanje ni mogoče, popravek izida pa sam popravi lestvico. |
 | Študenta z enakimi točkami si delita mesto: 1, 2, 2, 4. | Vrstni red po imenu ne bi bil pošten. |
@@ -38,13 +42,37 @@ Projekt je uspešen, če dosežemo teh pet ciljev:
 | Fakulteto študent izbere ob registraciji in je pozneje ne spreminja. | S točkami ne more prestopiti k boljši fakulteti. |
 | Igra nima denarja, žetonov, trgovanja ali nagrad. | Uporabljamo samo navidezne točke brez denarne vrednosti. |
 
+### Točke na lestvici
+
+Lestvica študentov pokaže točke in zraven dobiček ali izgubo za izbrano obdobje: teden ali sezono.
+
+- **Teden:** točke so končno stanje tedna, torej 1000 in dobiček.
+- **Sezona:** točke so seštevek končnih stanj tednov, dobiček pa seštevek tedenskih dobičkov.
+- Vsak ponedeljek se stanje začne znova s 1000, staro stanje se ne prenese.
+- Za vse štejemo enako število tednov. Teden brez napovedi ali pred registracijo šteje kot 1000 točk in dobiček 0.
+- Štejejo samo dogodki z izidom. Vrstni red po točkah in po dobičku je zato vedno enak.
+
+Točke za igranje so ločene od točk na lestvici. Na profilu študent vidi, koliko jih ima ta teden še na voljo.
+
+Primer ene sezone: Marko v 2. tednu ne igra, Eva se registrira v 3. tednu. V tabeli so končna stanja, v oklepaju je dobiček.
+
+| Teden | Ana | Marko | Eva |
+| --- | --- | --- | --- |
+| 1 | 1300 (+300) | 1100 (+100) | 1000 (0) |
+| 2 | 900 (−100) | 1000 (0) | 1000 (0) |
+| 3 | 1500 (+500) | 1200 (+200) | 1800 (+800) |
+| 4 | 800 (−200) | 1400 (+400) | 0 (−1000) |
+| **Sezona** | **4500 (+500)** | **4700 (+700)** | **3800 (−200)** |
+
+Vrstni red je Marko, Ana, Eva. Pri lestvici fakultet primerjamo povprečni dobiček.
+
 ### Hibridni pristop
 
 | Vrsta dogodka | Primer | Izid potrdi | Kdaj |
 | --- | --- | --- | --- |
 | Resnični | Ali bo Slovenija zmagala? | Administrator | Prva različica |
-| Naključni | Ali bo izžrebana rdeča? | Naključni generator | Prvi dodatek |
-| Podatkovni | Ali bo jutri temperatura nad 10 °C? | Samodejno prek zunanjega API | Zadnji dodatek |
+| Naključni | Ali bo izžrebana rdeča? | Naključni generator | Možen dodatek |
+| Podatkovni | Ali bo jutri temperatura nad 10 °C? | Samodejno prek zunanjega API | Možen dodatek |
 
 ## Primeri dogodkov
 
@@ -63,25 +91,38 @@ Uporabimo jih lahko tudi kot testne podatke.
 | Kategorije | Je dogodke mogoče prikazati po kategoriji. | Ema |
 | Napovedi | Študent zastavi točke in odda DA ali NE samo do roka, ponovna oddaja ni mogoča. | Vid |
 | Izidi | Administrator vnese ali popravi izid oziroma dogodek razveljavi. | Vid |
-| Točke in lestvici | Se po vnosu izida posodobita lestvici študentov in fakultet. | Tim |
+| Točke in lestvici | Se po vnosu izida posodobita lestvici študentov in fakultet, pri študentih je mogoče izbrati teden ali sezono. | Tim |
 | Profil | Študent vidi svoje podatke, točke in zgodovino napovedi. | Ema in Tim |
 
 Pri profilu Ema pripravi osebne podatke in spremembo gesla, Tim pa točke, zgodovino in statistiko. Strani za vse funkcije izdela Dragiša, poti API in klice s strani Rene.
 
 Neprijavljen obiskovalec vidi začetno stran, seznam dogodkov in podrobnosti. Za napoved, profil in lestvici se mora prijaviti.
 
-Emin predlog, pripombe do 19. 12.:
+Pravila za račun in prijavo:
 
 - Geslo ima vsaj 15 znakov.
 - Vzdevek ima od 3 do 20 znakov.
 - V vzdevku so dovoljene črke, številke in podčrtaj.
 - Prijava velja 24 ur.
 
-Prvi priporočeni dodatek: naključni dogodki. Dodatkov ne začnemo pred 3. 1. in samo, če celoten krog igre deluje.
-
-Ostali možni dodatki po vrsti, ko prva različica deluje: predlogi študentov, iskanje po besedilu, grafi, tedenska lestvica, kvote, več sezon, podatkovni dogodki s samodejnim pridobivanjem izidov. Če dodamo kvote, se kvota zaklene ob oddaji napovedi in shrani skupaj z njo.
-
 Ni vključeno: stave za denar, zasebne lige, mobilna aplikacija, prilagoditev za telefon in objava na javnem strežniku.
+
+## Dodatki
+
+Dodatkov ne začnemo pred 3. 1. in samo, če celoten krog igre deluje. Vrstni red je po glasovih ekipe do 20. 12. zvečer, glasujemo še do 23. 12.
+
+| Mesto | Dodatek | Kaj pomeni |
+| --- | --- | --- |
+| 1 | Iskanje dogodkov | Študent dogodek poišče po besedilu, sem spada tudi filter po stanju in fakulteti. |
+| 2–4 | Naključni dogodki | Izid določi naključni generator, zato je dogodkov vedno dovolj in je izid znan takoj po roku. |
+| 2–4 | Dnevni bonus | Za vsak dan obiska +50 TUM za igranje. Bonus se k dobičku ne šteje, tedenska izguba na lestvici pa je takrat največ 1000. |
+| 2–4 | Predlogi študentov | Študent predlaga dogodek, administrator ga potrdi ali zavrne. |
+| 5 | Grafi | Na primer dobiček po tednih na profilu. |
+| 6 | Več sezon | Po koncu sezone se začne nova, na lestvici je tudi prikaz za ves čas. |
+| 7 | Dosežki | Značke, na primer za pet pravilnih napovedi zapored. |
+| 8 | Samodejni izidi | Izid pridobimo iz zunanjega vira, na primer za vreme. |
+
+Kvot ne načrtujemo, ker bi zapletle pravila in izračun točk. Pri enakem številu glasov začnemo z dodatkom, ki ga je lažje izvesti.
 
 # 3. Tehnologije in zgradba
 
@@ -199,7 +240,7 @@ Primeri napake 409: oddaja po roku, ponovna oddaja napovedi ali premalo točk.
 - Identiteta prijavljenega uporabnika se pridobi iz seje.
 - Napake se vračajo v enotni obliki JSON.
 - Stanja dogodkov so `open`, `closed` in `cancelled`.
-- Zastavek mora biti pozitivno celo število in ne sme presegati 500 točk (TUM).
+- Zastavek mora biti večkratnik števila 50, najmanj 50 in največ 500 točk (TUM).
 
 Primer odgovora ob napaki:
 
@@ -312,7 +353,7 @@ ID uporabnika se pridobi iz seje in ga uporabnik ne pošilja v zahtevi.
 
 Možne napake:
 
-- `400` – neveljavni podatki, odgovor ni DA ali NE oziroma zastavek ni pozitivno celo število ali presega 500 točk.
+- `400` – neveljavni podatki, odgovor ni DA ali NE oziroma zastavek ni večkratnik števila 50 med 50 in 500 točkami.
 - 401 – uporabnik ni prijavljen.
 - 403 – uporabnik nima pravice do oddaje napovedi.
 - 404 – dogodek ne obstaja.
@@ -320,8 +361,7 @@ Možne napake:
 
 ### Nadaljnje usklajevanje
 
-- Način upravljanja sej in zaščita CSRF se uskladita s članom 2.
-- Najmanjši dovoljeni zastavek se uskladi s članom 4.
+- Način upravljanja sej in zaščita CSRF se uskladita z Emo.
 - Podrobnosti preostalih API poti se dopolnjujejo med razvojem.
 - API se dokumentira tudi v Swaggerju.
 
