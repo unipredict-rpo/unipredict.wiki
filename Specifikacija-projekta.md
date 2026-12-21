@@ -102,8 +102,8 @@ Pravila za račun in prijavo:
 
 - Geslo ima vsaj 15 znakov.
 - Vzdevek ima od 3 do 20 znakov.
-- V vzdevku so dovoljene črke, številke in podčrtaj.
-- Prijava velja 24 ur.
+- V vzdevku so dovoljene črke, številke in podčrtaj, brez presledkov.
+- Prijava velja 24 ur oziroma dokler se uporabnik sam ne odjavi.
 
 Ni vključeno: stave za denar, zasebne lige, mobilna aplikacija, prilagoditev za telefon in objava na javnem strežniku.
 
