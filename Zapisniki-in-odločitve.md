@@ -15,6 +15,7 @@ Tu so zapisani sestanki in pomembne odločitve. Pravila, ki trenutno veljajo, so
 | 20. 12. | Lestvica študentov ob dobičku pokaže še točke, izbrati je mogoče teden ali sezono. | Študent vidi trenutni in skupni uspeh. | uskladitev 20. 12. |
 | 20. 12. | Potrjen pull request združi avtor. Če tega ne naredi v enem dnevu, ga lahko združi Domen ali Radovan. | Potrjeno delo ne obstane. | [#57](https://github.com/unipredict-rpo/unipredict/pull/57) |
 | 20. 12. | Novo potrjeno pravilo isti dan vpišemo na Wiki. | Wiki vedno pokaže, kaj velja. | dogovor 1.2 |
+| 21. 12. | Po popravku izida lahko študent v minusu spet napoveduje, ko ima vsaj 50 TUM, in ne šele v ponedeljek. | Velja isto pravilo kot sicer, točke pa računamo sproti brez posebne tabele. | [#23](https://github.com/unipredict-rpo/unipredict/issues/23) |
 
 ## Zapisnik: prvi sestanek, 16. 12. 2026
 
