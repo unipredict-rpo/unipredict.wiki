@@ -34,7 +34,7 @@ Projekt je uspešen, če dosežemo teh pet ciljev:
 | Dogodek šteje v teden, v katerem je rok za napoved, tudi če je izid vnesen pozneje. Napovedujemo samo dogodke tekočega tedna. | Vedno je jasno, iz katerega tedna so zastavljene točke. |
 | Razveljavljen dogodek nikomur ne prinese točk, točke se povrnejo. | Dogodek lahko odpade ali nima jasnega izida. |
 | Prestavljen dogodek razveljavimo, točke vrnemo in po potrebi ustvarimo novega. Dogodka, ki že ima izid, ne razveljavimo, izid pa lahko popravimo. | Stare napovedi se ne prenašajo na drug termin. |
-| Če po popravku izida stanje pade pod 0, tako ostane. Študent do ponedeljka ne more oddati novih napovedi. | Že oddanih napovedi ne brišemo, nov teden pa začne znova s 1000. |
+| Če po popravku izida stanje pade pod 0, tako ostane. Novo napoved študent lahko odda, ko ima spet vsaj 50 TUM. | Že oddanih napovedi ne brišemo, nov teden pa začne znova s 1000. |
 | Izbrišemo lahko samo dogodek brez napovedi, drugega razveljavimo. | Napovedi študentov ne smejo izginiti iz zgodovine. |
 | Točke sproti izračunamo iz napovedi in izidov, posebne tabele točk ni. | Dvojno točkovanje ni mogoče, popravek izida pa sam popravi lestvico. |
 | Študenta z enakimi točkami si delita mesto: 1, 2, 2, 4. | Vrstni red po imenu ne bi bil pošten. |
