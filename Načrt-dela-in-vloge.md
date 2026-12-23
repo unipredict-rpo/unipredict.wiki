@@ -124,3 +124,5 @@ Natančen prikaz po nalogah je na tabli v pogledu **Časovni načrt**.
 Razvijamo iterativno in inkrementalno: po vsakem sprintu deluje več aplikacije. Iz Scruma uporabljamo sprinte s ciljem, iz Kanbana pa tablo, na kateri ima vsak v delu največ dve nalogi.
 
 Pravila za veje, commite in pregled kode so v datoteki [CONTRIBUTING.md](https://github.com/unipredict-rpo/unipredict/blob/main/CONTRIBUTING.md), navodila za zagon pa v [README.md](https://github.com/unipredict-rpo/unipredict/blob/main/README.md).
+
+Usklajujemo se sproti pisno na Discordu, klic ali sestanek imamo samo po potrebi. Sklepe zapišemo na stran [[Zapisniki in odločitve]].
