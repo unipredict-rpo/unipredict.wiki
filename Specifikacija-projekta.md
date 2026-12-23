@@ -109,18 +109,18 @@ Ni vključeno: stave za denar, zasebne lige, mobilna aplikacija, prilagoditev za
 
 ## Dodatki
 
-Dodatkov ne začnemo pred 3. 1. in samo, če celoten krog igre deluje. Vrstni red je po glasovih ekipe do 20. 12. zvečer, glasujemo še do 23. 12.
+Dodatkov ne začnemo pred 3. 1. in samo, če celoten krog igre deluje. Vrstni red je po glasovih ekipe do 23. 12.
 
 | Mesto | Dodatek | Kaj pomeni |
 | --- | --- | --- |
 | 1 | Iskanje dogodkov | Študent dogodek poišče po besedilu, sem spada tudi filter po stanju in fakulteti. |
-| 2–4 | Naključni dogodki | Izid določi naključni generator, zato je dogodkov vedno dovolj in je izid znan takoj po roku. |
-| 2–4 | Dnevni bonus | Za vsak dan obiska +50 TUM za igranje. Bonus se k dobičku ne šteje, tedenska izguba na lestvici pa je takrat največ 1000. |
-| 2–4 | Predlogi študentov | Študent predlaga dogodek, administrator ga potrdi ali zavrne. |
-| 5 | Grafi | Na primer dobiček po tednih na profilu. |
-| 6 | Več sezon | Po koncu sezone se začne nova, na lestvici je tudi prikaz za ves čas. |
-| 7 | Dosežki | Značke, na primer za pet pravilnih napovedi zapored. |
-| 8 | Samodejni izidi | Izid pridobimo iz zunanjega vira, na primer za vreme. |
+| 2 | Predlogi študentov | Študent predlaga dogodek, administrator ga potrdi ali zavrne. |
+| 3 | Dnevni bonus | Za vsak dan obiska +50 TUM za igranje. Bonus se k dobičku ne šteje, tedenska izguba na lestvici pa je takrat največ 1000. |
+| 4–5 | Naključni dogodki | Izid določi naključni generator, zato je dogodkov vedno dovolj in je izid znan takoj po roku. |
+| 4–5 | Grafi | Na primer dobiček po tednih na profilu. |
+| 6 | Dosežki | Značke, na primer za pet pravilnih napovedi zapored. |
+| 7–8 | Več sezon | Po koncu sezone se začne nova, na lestvici je tudi prikaz za ves čas. |
+| 7–8 | Samodejni izidi | Izid pridobimo iz zunanjega vira, na primer za vreme. |
 
 Kvot ne načrtujemo, ker bi zapletle pravila in izračun točk. Pri enakem številu glasov začnemo z dodatkom, ki ga je lažje izvesti.
 
