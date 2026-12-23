@@ -307,11 +307,18 @@ Primer uspešnega odgovora (200):
     "category_id": 1,
     "category_name": "Vreme",
     "deadline": "2027-02-19T12:00:00Z",
+    "starts_at": "2027-02-19T14:00:00Z",
+    "created_at": "2026-12-18T10:00:00Z",
     "status": "open",
     "yes_percent": 60
   }
 ]
 ```
+Polje `starts_at` predstavlja čas začetka dogodka, polje `created_at` pa čas ustvarjanja dogodka.
+
+Rok za oddajo napovedi (`deadline`) mora biti pred začetkom dogodka (`starts_at`) ali enak času začetka dogodka.
+
+Vsi časovni podatki so zapisani v formatu ISO 8601 (UTC) z oznako Z.
 
 Polje category_name omogoča neposreden prikaz imena kategorije na strani.
 
