@@ -16,6 +16,7 @@ Tu so zapisani sestanki in pomembne odločitve. Pravila, ki trenutno veljajo, so
 | 20. 12. | Potrjen pull request združi avtor. Če tega ne naredi v enem dnevu, ga lahko združi Domen ali Radovan. | Potrjeno delo ne obstane. | [#57](https://github.com/unipredict-rpo/unipredict/pull/57) |
 | 20. 12. | Novo potrjeno pravilo isti dan vpišemo na Wiki. | Wiki vedno pokaže, kaj velja. | dogovor 1.2 |
 | 21. 12. | Po popravku izida lahko študent v minusu spet napoveduje, ko ima vsaj 50 TUM, in ne šele v ponedeljek. | Velja isto pravilo kot sicer, točke pa računamo sproti brez posebne tabele. | [#23](https://github.com/unipredict-rpo/unipredict/issues/23) |
+| 23. 12. | Vrstni red dodatkov: iskanje dogodkov, predlogi študentov, dnevni bonus, nato naključni dogodki in grafi. | Tako je glasovala ekipa. | [[Specifikacija projekta]] |
 
 ## Zapisnik: prvi sestanek, 16. 12. 2026
 
@@ -31,3 +32,8 @@ Uskladitev je potekala pisno na Discordu. Do večera so odgovorili štirje član
 - **Lestvica** ob dobičku pokaže še točke, izbrati je mogoče teden ali sezono.
 - **Dodatki** po dosedanjih glasovih: iskanje dogodkov, nato izenačeno naključni dogodki, dnevni bonus in predlogi študentov. Glasujemo še do 23. 12.
 - **Dogovor 1.2** je podlaga za sprint 1, ki traja od 20. do 27. 12.
+
+## Konzultacije, 21. 12. 2026
+
+- **Prisotni:** Domen, Tim in Vid
+- **Povzetek:** profesor je potrdil, da je projekt ustrezen. Pomembni so predvsem uporaba orodij z vaj, sodelovanje, komunikacija in približno enaka aktivnost vseh.
